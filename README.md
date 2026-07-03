@@ -1,6 +1,6 @@
 # QR Code Generator
 
-A modern, responsive QR Code Generator built using HTML, CSS, and JavaScript. Generate QR codes instantly from text or URLs and download them as PNG images.
+A modern, responsive QR Code Generator built using HTML, CSS, and JavaScript. It generates QR codes instantly from text or URLs and allows users to download them as PNG images.
 
 ## 🚀 Features
 
@@ -18,20 +18,20 @@ A modern, responsive QR Code Generator built using HTML, CSS, and JavaScript. Ge
 - JavaScript
 - QRCode.js Library
 
-## 📷 Screenshot
-
-(Add a screenshot after uploading to GitHub.)
-
 ## 🌐 Live Demo
 
-(Add your Vercel link here after deployment.)
+https://YOUR-VERCEL-LINK.vercel.app
+
+## 📂 GitHub Repository
+
+https://github.com/Sireeshamuppala0504/digitalheroes-qr-generator
 
 ## 👩‍💻 Author
 
 **Muppala Sireesha**
 
-Email: sireeshamuppala0504@gmail.com
+📧 Email: sireeshamuppala0504@gmail.com
 
 ---
 
-Built as part of the Digital Heroes Developer Trial Task.
+Built as part of the **Digital Heroes Developer Trial Task**.
