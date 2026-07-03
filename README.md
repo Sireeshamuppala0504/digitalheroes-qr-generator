@@ -20,7 +20,7 @@ A modern, responsive QR Code Generator built using HTML, CSS, and JavaScript. It
 
 ## 🌐 Live Demo
 
-https://YOUR-VERCEL-LINK.vercel.app
+https://digitalheroes-qr-generator-nh5ay0mfz-sireesha-projects.vercel.app
 
 ## 📂 GitHub Repository
 
