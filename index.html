@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QR Code Generator | Digital Heroes Task</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>QR Code Generator</h1>
+
+    <p>
+        Generate QR codes instantly from any text or website URL.
+    </p>
+
+    <input
+        type="text"
+        id="qrText"
+        placeholder="Enter text or URL">
+
+    <div class="buttons">
+
+        <button id="generateBtn">
+            Generate QR Code
+        </button>
+
+        <button id="clearBtn">
+            Clear
+        </button>
+
+    </div>
+
+    <div id="qrBox">
+
+        <div id="qrCode"></div>
+
+    </div>
+
+    <button id="downloadBtn">
+        Download QR Code
+    </button>
+
+    <footer>
+
+        <h3>Muppala Sireesha</h3>
+
+        <p>sireeshamuppala0504@gmail.com</p>
+
+        <a href="https://digitalheroesco.com" target="_blank">
+
+            <button class="digitalBtn">
+
+                Built for Digital Heroes
+
+            </button>
+
+        </a>
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
